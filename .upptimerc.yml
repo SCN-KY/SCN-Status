@@ -3,24 +3,37 @@ repo: SCN-Status
 skipDeleteIssues: true
 user-agent: scn-uptime
 
+secrets:
+  - INTERNAL_SITE
+  - MAIL_SITE
+  - MAIL_CLIENT_URL
+  - MAIL_CLIENT_PORT_IN
+  - MAIL_CLIENT_PORT_OUT
+
 sites:
   - name: Main Site
     url: https://www.starlightcommunity.network
-    icon: https://static.wixstatic.com/media/12679b_f990c0dfc4744a7d828199dd2c91ea50~mv2.png
   - name: Fallback Site
     url: https://fallback.starlightcommunity.network
   - name: Classic Site
     url: https://classic.starlightcommunity.network
   - name: Support Forum
     url: https://support.starlightcommunity.network
-    icon: https://static.wixstatic.com/media/12679b_f990c0dfc4744a7d828199dd2c91ea50~mv2.png
-  - name: Scumcraft
+  - name: Link in Bio
+    url: https://bio.starlightcommunity.network
+  - name: Internal
+    url: $INTERNAL_SITE
+  - name: Mail
+    url: $MAIL_SITE
+  - name: Mail Client In
     check: "tcp-ping"
-    url: scumcraft.starlightcommunity.net
-    port: 25696
-    icon: https://static.wixstatic.com/media/2d311a_ff5d4c5be50b4692a391da67869d1b95~mv2.png
-  - name: Collin3DModels
-    url: https://collin3dmodels.com
+    url: $MAIL_CLIENT_URL
+    port: $MAIL_CLIENT_PORT_IN
+    icon: https://static.wixstatic.com/media/12679b_f990c0dfc4744a7d828199dd2c91ea50~mv2.png
+  - name: Mail Client Out
+    check: "tcp-ping"
+    url: $MAIL_CLIENT_URL
+    port: $MAIL_CLIENT_PORT_OUT
 
 status-website:
   cname: old.status.starlightcommunity.network
