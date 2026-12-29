@@ -4,10 +4,10 @@
     "url": "https://starlightcommunity.network",
     "icon": "https://icons.duckduckgo.com/ip3/starlightcommunity.network.ico",
     "slug": "main-site",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "99.23%",
-    "uptimeWeek": "99.89%",
+    "uptimeDay": "99.00%",
+    "uptimeWeek": "99.86%",
     "uptimeMonth": "99.97%",
     "uptimeYear": "100.00%",
     "time": 411,
@@ -16,7 +16,7 @@
     "timeMonth": 455,
     "timeYear": 411,
     "dailyMinutesDown": {
-      "2026-12-29": 11
+      "2026-12-29": 14
     }
   },
   {
@@ -24,11 +24,11 @@
     "url": "https://fallback.starlightcommunity.network",
     "icon": "https://icons.duckduckgo.com/ip3/fallback.starlightcommunity.network.ico",
     "slug": "fallback-site",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.80%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 383,
     "timeDay": 328,
@@ -36,7 +36,8 @@
     "timeMonth": 294,
     "timeYear": 329,
     "dailyMinutesDown": {
-      "2026-01-09": 9
+      "2026-01-09": 9,
+      "2026-12-29": 3
     }
   },
   {
@@ -44,11 +45,11 @@
     "url": "https://classic.starlightcommunity.network",
     "icon": "https://icons.duckduckgo.com/ip3/classic.starlightcommunity.network.ico",
     "slug": "classic-site",
-    "status": "up",
+    "status": "down",
     "uptime": "99.97%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.83%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.93%",
     "time": 372,
     "timeDay": 338,
@@ -56,7 +57,8 @@
     "timeMonth": 329,
     "timeYear": 373,
     "dailyMinutesDown": {
-      "2026-04-27": 385
+      "2026-04-27": 385,
+      "2026-12-29": 3
     }
   },
   {
@@ -64,12 +66,12 @@
     "url": "https://support.starlightcommunity.network",
     "icon": "https://icons.duckduckgo.com/ip3/support.starlightcommunity.network.ico",
     "slug": "support-forum",
-    "status": "up",
-    "uptime": "24.43%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "38.39%",
-    "uptimeYear": "24.43%",
+    "status": "down",
+    "uptime": "24.49%",
+    "uptimeDay": "99.85%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "39.29%",
+    "uptimeYear": "24.49%",
     "time": 970,
     "timeDay": 1312,
     "timeWeek": 1387,
@@ -311,7 +313,8 @@
       "2026-04-29": 1440,
       "2026-04-28": 1440,
       "2026-04-27": 1440,
-      "2026-04-26": 779
+      "2026-04-26": 779,
+      "2026-12-29": 2
     }
   },
   {
@@ -319,19 +322,20 @@
     "url": "https://bio.starlightcommunity.network",
     "icon": "https://icons.duckduckgo.com/ip3/bio.starlightcommunity.network.ico",
     "slug": "link-in-bio",
-    "status": "up",
-    "uptime": "92.38%",
-    "uptimeDay": "77.65%",
-    "uptimeWeek": "92.38%",
-    "uptimeMonth": "92.38%",
-    "uptimeYear": "92.38%",
+    "status": "down",
+    "uptime": "92.81%",
+    "uptimeDay": "99.87%",
+    "uptimeWeek": "92.81%",
+    "uptimeMonth": "92.81%",
+    "uptimeYear": "92.81%",
     "time": 622,
-    "timeDay": 696,
+    "timeDay": 666,
     "timeWeek": 622,
     "timeMonth": 622,
     "timeYear": 622,
     "dailyMinutesDown": {
-      "2026-12-28": 472
+      "2026-12-28": 472,
+      "2026-12-29": 2
     }
   },
   {
@@ -339,9 +343,9 @@
     "url": "$INTERNAL_SITE",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "internal",
-    "status": "up",
+    "status": "down",
     "uptime": "99.67%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.90%",
     "uptimeWeek": "99.67%",
     "uptimeMonth": "99.67%",
     "uptimeYear": "99.67%",
@@ -351,7 +355,8 @@
     "timeMonth": 1045,
     "timeYear": 1045,
     "dailyMinutesDown": {
-      "2026-12-24": 21
+      "2026-12-24": 21,
+      "2026-12-29": 1
     }
   },
   {
@@ -359,9 +364,9 @@
     "url": "$MAIL_SITE",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail",
-    "status": "up",
+    "status": "down",
     "uptime": "99.67%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.93%",
     "uptimeWeek": "99.67%",
     "uptimeMonth": "99.67%",
     "uptimeYear": "99.67%",
@@ -371,7 +376,8 @@
     "timeMonth": 363,
     "timeYear": 363,
     "dailyMinutesDown": {
-      "2026-12-24": 20
+      "2026-12-24": 20,
+      "2026-12-29": 1
     }
   },
   {
@@ -379,9 +385,9 @@
     "url": "$MAIL_CLIENT_URL",
     "icon": "https://static.wixstatic.com/media/12679b_f990c0dfc4744a7d828199dd2c91ea50~mv2.png",
     "slug": "mail-client-in",
-    "status": "up",
+    "status": "down",
     "uptime": "99.68%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.95%",
     "uptimeWeek": "99.68%",
     "uptimeMonth": "99.68%",
     "uptimeYear": "99.68%",
@@ -391,7 +397,8 @@
     "timeMonth": 121,
     "timeYear": 121,
     "dailyMinutesDown": {
-      "2026-12-24": 20
+      "2026-12-24": 20,
+      "2026-12-29": 1
     }
   },
   {
@@ -399,19 +406,20 @@
     "url": "$MAIL_CLIENT_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-client-out",
-    "status": "up",
-    "uptime": "99.68%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.68%",
-    "uptimeMonth": "99.68%",
-    "uptimeYear": "99.68%",
+    "status": "down",
+    "uptime": "99.70%",
+    "uptimeDay": "99.98%",
+    "uptimeWeek": "99.70%",
+    "uptimeMonth": "99.70%",
+    "uptimeYear": "99.70%",
     "time": 122,
     "timeDay": 134,
     "timeWeek": 122,
     "timeMonth": 122,
     "timeYear": 122,
     "dailyMinutesDown": {
-      "2026-12-24": 20
+      "2026-12-24": 20,
+      "2026-12-29": 0
     }
   }
 ]
