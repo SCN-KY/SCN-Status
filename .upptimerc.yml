@@ -12,7 +12,7 @@ secrets:
 
 sites:
   - name: Main Site
-    url: https://www.starlightcommunity.network
+    url: https://starlightcommunity.network
   - name: Fallback Site
     url: https://fallback.starlightcommunity.network
   - name: Classic Site
