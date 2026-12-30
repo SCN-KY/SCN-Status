@@ -3,6 +3,15 @@ repo: SCN-Status
 skipDeleteIssues: true
 user-agent: scn-uptime
 
+workflowSchedule:
+  graphs: "0 0 * * *"
+  responseTime: "0 23 * * *"
+  staticSite: "0 1 * * *"
+  summary: "0 0 * * *"
+  updateTemplate: "0 0 * * *"
+  updates: "0 3 * * *"
+  uptime: "*/5 * * * *"
+
 secrets:
   - INTERNAL_SITE
   - MAIL_SITE
@@ -63,4 +72,4 @@ status-website:
       href: https://www.starlightcommunity.network
     - title: Fallback Site
       href: https://fallback.starlightcommunity.network
-  robotsText: "User-agent: Googlebot \n Disallow: /"
+  robotsText: "User-agent: * \n Disallow: / \n \n User-agent: GPTBot \n Disallow: / \n \n User-agent: ChatGPT-User \n Disallow: / \n \n User-agent: ClaudeBot \n Disallow: / \n \n User-agent: anthropic-ai \n Disallow: / \n \n User-agent: Google-Extended \n Disallow: / \n \n User-agent: CCBot \n Disallow: / \n \n User-agent: PerplexityBot \n Disallow: / \n \n User-agent: Bytespider \n Disallow: / \n \n User-agent: Meta-ExternalAgent \n Disallow: / \n \n User-agent: Phare \n Allow: / \n \n User-agent: DuckDuckBot \n Allow: / \n \n User-agent: Googlebot \n Allow: / \n \n User-agent: Bingbot \n Allow: /"
